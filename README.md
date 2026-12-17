@@ -33,7 +33,7 @@ Courses & Certificates
 Currently Learning
 
 - Web Application Security
-- Networking & CCNA
+- Networking
 - Linux
 - Git & GitHub
 
